@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moonshield: Beyond Earth</title>
+  <meta name="claude:search" content="Moonshield: Beyond Earth, tarayıcıda 3D Ay üssü kurma oyunu. Video arka planlı ana menü ve hikâye sunusuyla açılır; oyuncu alttaki kategori çubuğundan yapı seçip platoya yerleştirir, dört astronota görev verir ve ekibi 14 gün hayatta tutar. Moon base building strategy and colony simulation game.">
+  <link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./assets/game.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/game.css">
+  <link rel="stylesheet" href="./assets/faz5.css">
+</head>
+<body>
+  <canvas id="scene"></canvas>
+  <div id="badges"></div>
+  <div id="hud">
+    <div id="note"></div>
+    <div id="strips"></div>
+    <ul id="log"></ul>
+    <aside id="preview" hidden></aside>
+    <aside id="build" class="panel" hidden>
+      <button class="close" data-act="shut" aria-label="İnşaat panelini kapat">×</button>
+      <h2>İnşaat</h2>
+      <div id="advice"></div>
+      <nav id="cats"></nav>
+      <div id="list"></div>
+      <div id="queue"></div>
+    </aside>
+    <aside id="tasks" class="panel" hidden></aside>
+    <aside id="life" class="panel" hidden></aside>
+    <aside id="energy" class="panel" hidden></aside>
+    <aside id="mission" class="panel" hidden></aside>
+    <aside id="clock" class="panel" hidden></aside>
+    <aside id="person" class="panel" hidden></aside>
+    <aside id="card" hidden><div id="card-body"></div></aside>
+    <footer id="tray">
+      <div id="crew"></div>
+      <div id="tabs"></div>
+      <div id="time"></div>
+      <button id="clock-tab" data-panel="clock"></button>
+    </footer>
+  </div>
+  <div id="tip" role="tooltip" hidden></div>
+  <div id="guide" role="region" aria-label="Rehber" hidden></div>
+  <div id="toast" role="status" hidden></div>
+  <dialog id="dialog"></dialog>
+</body>
+</html>
