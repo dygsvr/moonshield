@@ -2,18 +2,19 @@
 <html lang="tr">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Moonshield: Beyond Earth</title>
   <meta name="description" content="Moonshield: Beyond Earth, oyuncunun Ay’da kendi kendine yetebilen bir üs kurduğu 3D simülasyondur. Dört kişilik ekip Mons Mouton platosuna iner. Bir yanda güneşli düzlük, öbür yanda buz saklıyor olabilecek karanlık çukurlar vardır. Oyuncu 14 günde 24 yapıyı kurar ve ekibini hayatta tutar.">
   <link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/index-CHN2Gv16.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-ChuU0CYs.css">
+  <script type="module" crossorigin src="./assets/index-CqqvGL9E.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CqDC4Hkf.css">
 </head>
 <body>
   <canvas id="scene"></canvas>
   <div id="badges"></div>
   <div id="hud">
     <div id="note"></div>
+    <button id="works" data-panel="build" data-hint="works"></button>
     <div id="strips"></div>
     <ul id="log"></ul>
     <aside id="preview" hidden></aside>
@@ -35,6 +36,8 @@
     <aside id="clock" class="panel" hidden></aside>
     <aside id="crew" class="panel" hidden></aside>
     <aside id="menu" class="panel" hidden></aside>
+    <aside id="advisor" class="panel" hidden></aside>
+    <button id="help-tab" data-act="help" data-hint="help" aria-label="Yardım">?</button>
     <button id="menu-tab" data-panel="menu" data-hint="menu">☰ Menü</button>
     <aside id="card" hidden><div id="card-body"></div></aside>
     <header id="top">

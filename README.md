@@ -14,26 +14,42 @@ npx http-server .
 ```
 
 ## Kontroller
+Telefon ve bilgisayar düzeni kendiliğinden seçilir.
+
+### Bilgisayar
 | Tuş | İşlem |
 |---|---|
 | Sol tık | Seç, yerleştir |
+| Sağ tık | Yerleştirirken yapıyı döndür |
 | Sağ tuş | Basılı tut: gez |
 | Orta tuş | Basılı tut: döndür |
 | Tekerlek | Yakınlaş, uzaklaş |
 | WASD, oklar | Gez |
-| Q / E | Döndür |
+| Q / E | Kamerayı döndür |
 | Z / X | Yakınlaş, uzaklaş |
+| R | Yerleştirirken yapıyı döndür |
 | 1–5 | Yapı türleri |
 | G | Görevler |
 | C | Astronotlar, sırayla |
 | V | Durum |
 | T | Saat |
 | N | Günü başlat, adım atla |
-| M | Menü |
-| R | Yerleştirirken yapıyı döndür |
-| Esc | Kapat, vazgeç |
+| O | Otomatik adım |
+| H | Yardım |
+| Esc | Vazgeç, kapat; hiçbiri yoksa menü |
 
-Telefonda dokunarak oynanır; gerçek telefonda henüz denenmedi.
+### Telefon
+| Hareket | İşlem |
+|---|---|
+| Tek parmak | Sürükle: haritada gez |
+| İki parmak | Aç, kapat: yakınlaş, uzaklaş |
+| İki parmak | Çevir ya da yana kaydır: döndür |
+| Dokun | Yapıyı ya da astronotu seç |
+| Yapıyı sürükle | Yerleştirirken yerini değiştir, harita kaymaz |
+| ↻ Döndür | Yapının yönünü çevir |
+| İnşa et | Yapıyı oraya kur |
+
+Telefon sürümü gerçek telefonda henüz denenmedi: gördüğünüz sorunları yazın.
 
 ## Test edenler için
 Önce kimseden açıklama almadan 5 dakika oynayın. Sonra şunlara bakın:
