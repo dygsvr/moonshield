@@ -4,11 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Moonshield: Beyond Earth</title>
-  <meta name="claude:search" content="Moonshield: Beyond Earth, tarayıcıda 3D Ay üssü kurma oyunu. Video arka planlı ana menü ve hikâye sunusuyla açılır; oyuncu alttaki kategori çubuğundan yapı seçip platoya yerleştirir, dört astronota görev verir ve ekibi 14 gün hayatta tutar. Moon base building strategy and colony simulation game.">
+  <meta name="description" content="Moonshield: Beyond Earth, oyuncunun Ay’da kendi kendine yetebilen bir üs kurduğu 3D simülasyondur. Dört kişilik ekip Mons Mouton platosuna iner. Bir yanda güneşli düzlük, öbür yanda buz saklıyor olabilecek karanlık çukurlar vardır. Oyuncu 14 günde 24 yapıyı kurar ve ekibini hayatta tutar.">
   <link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/game.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/game.css">
-  <link rel="stylesheet" href="./assets/faz5.css">
+  <script type="module" crossorigin src="./assets/index-CHN2Gv16.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-ChuU0CYs.css">
 </head>
 <body>
   <canvas id="scene"></canvas>
@@ -20,29 +19,49 @@
     <aside id="preview" hidden></aside>
     <aside id="build" class="panel" hidden>
       <button class="close" data-act="shut" aria-label="İnşaat panelini kapat">×</button>
-      <h2>İnşaat</h2>
+      <h2 id="cat-name"></h2>
       <div id="advice"></div>
-      <nav id="cats"></nav>
       <div id="list"></div>
+      <div id="legend"></div>
       <div id="queue"></div>
     </aside>
     <aside id="tasks" class="panel" hidden></aside>
-    <aside id="life" class="panel" hidden></aside>
-    <aside id="energy" class="panel" hidden></aside>
-    <aside id="mission" class="panel" hidden></aside>
+    <aside id="status" class="panel" hidden>
+      <button class="close" data-act="shut" aria-label="Durum panelini kapat">×</button>
+      <section id="life"></section>
+      <section id="energy"></section>
+      <section id="mission"></section>
+    </aside>
     <aside id="clock" class="panel" hidden></aside>
-    <aside id="person" class="panel" hidden></aside>
+    <aside id="crew" class="panel" hidden></aside>
+    <aside id="menu" class="panel" hidden></aside>
+    <button id="menu-tab" data-panel="menu" data-hint="menu">☰ Menü</button>
     <aside id="card" hidden><div id="card-body"></div></aside>
-    <footer id="tray">
-      <div id="crew"></div>
-      <div id="tabs"></div>
+    <header id="top">
+      <button id="day-tab" data-hint="day" data-panel="status"></button>
+      <button id="clock-tab" data-hint="clock" data-panel="clock"></button>
       <div id="time"></div>
-      <button id="clock-tab" data-panel="clock"></button>
+      <button id="score-tab" data-hint="score" data-panel="status"></button>
+    </header>
+    <footer id="tray">
+      <div id="people">
+        <button class="kirmizi" data-hint="person" data-act="person" data-i="0"><img src="./medya/portre-kirmizi.webp" alt=""><span></span></button>
+        <button class="mavi" data-hint="person" data-act="person" data-i="1"><img src="./medya/portre-mavi.webp" alt=""><span></span></button>
+        <button class="sari" data-hint="person" data-act="person" data-i="2"><img src="./medya/portre-sari.webp" alt=""><span></span></button>
+        <button class="yesil" data-hint="person" data-act="person" data-i="3"><img src="./medya/portre-yesil.webp" alt=""><span></span></button>
+      </div>
+      <nav id="bar" aria-label="Yapılar ve görevler"></nav>
+      <button id="needs" data-panel="status" aria-label="Durum ayrıntıları"></button>
     </footer>
   </div>
   <div id="tip" role="tooltip" hidden></div>
   <div id="guide" role="region" aria-label="Rehber" hidden></div>
   <div id="toast" role="status" hidden></div>
   <dialog id="dialog"></dialog>
+  <div id="home" role="dialog" aria-label="Ana menü" hidden>
+    <div id="home-pics" aria-hidden="true"></div>
+    <img id="home-mars" src="./medya/mars.png" alt="Mars">
+    <div id="home-body"></div>
+  </div>
 </body>
 </html>

@@ -5,7 +5,7 @@ Tarayıcıda oynanan 3D Ay üssü kurma oyunu. EarthBase Hackathon için **Takı
 > Bu depo takım içi **test sürümüdür**. Oyunun derlenmiş hâlini içerir; asıl kaynak kod takımın proje klasöründedir.
 
 ## Oynamak için
-Depo sayfasının sağındaki **About** bölümünde ya da **Settings → Pages** altında yazan linki açın. Kurulum gerekmez. Chrome, Edge ya da Firefox önerilir; ilk açılışta yaklaşık 50 MB iner.
+Depo sayfasının sağındaki **About** bölümünde ya da **Settings → Pages** altında yazan linki açın. Kurulum gerekmez. Chrome, Edge ya da Firefox önerilir; ilk açılışta yaklaşık 38 MB iner.
 
 Bilgisayarınızda çalıştırmak isterseniz (`index.html` dosyasına çift tıklamak çalışmaz):
 
@@ -14,13 +14,26 @@ npx http-server .
 ```
 
 ## Kontroller
-| İşlem | Bilgisayar | Telefon |
-|---|---|---|
-| Seç | Sol tuş | Dokun |
-| Kaydır | Sol tuşla sürükle | İki parmak |
-| Döndür | Sağ tuşla sürükle | Tek parmak |
-| Yakınlaş | Tekerlek | İki parmak |
-| Yapıyı çevir / Üsse dön / Vazgeç | R / H / Esc | Ekrandaki düğmeler |
+| Tuş | İşlem |
+|---|---|
+| Sol tık | Seç, yerleştir |
+| Sağ tuş | Basılı tut: gez |
+| Orta tuş | Basılı tut: döndür |
+| Tekerlek | Yakınlaş, uzaklaş |
+| WASD, oklar | Gez |
+| Q / E | Döndür |
+| Z / X | Yakınlaş, uzaklaş |
+| 1–5 | Yapı türleri |
+| G | Görevler |
+| C | Astronotlar, sırayla |
+| V | Durum |
+| T | Saat |
+| N | Günü başlat, adım atla |
+| M | Menü |
+| R | Yerleştirirken yapıyı döndür |
+| Esc | Kapat, vazgeç |
+
+Telefonda dokunarak oynanır; gerçek telefonda henüz denenmedi.
 
 ## Test edenler için
 Önce kimseden açıklama almadan 5 dakika oynayın. Sonra şunlara bakın:
